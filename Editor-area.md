@@ -1,4 +1,4 @@
-**DISCLAIMER:** _This page is not going to explain every feature of the editor area since it would take too long as it inherits methods of [RichTextFX](https://github.com/FXMisc/RichTextFX)'s CodeArea. However, you can see a full list of its methods on its [Javadoc](http://fxmisc.github.io/richtext/javadoc/0.9.1/org/fxmisc/richtext/CodeArea.html) page._
+**Disclaimer:** _This page is not going to explain every feature of the editor area since it would take too long as it inherits methods of [RichTextFX](https://github.com/FXMisc/RichTextFX)'s CodeArea. However, you can see a full list of its methods on its [Javadoc](http://fxmisc.github.io/richtext/javadoc/0.9.1/org/fxmisc/richtext/CodeArea.html) page._
 
 In Chorus, the editor area is the most important part of the UI, as it's where the user interacts the most, and it's built by _paragraphs_ (lines).   
 From the API, the active area is accessible by calling either `getArea()` or `getActiveTab().area`.
