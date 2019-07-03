@@ -1,5 +1,4 @@
 # Getting started
-* [Home](https://github.com/iAmGio/chorus/wiki)
 * [Your first add-on](https://github.com/iAmGio/chorus/wiki/Your-first-add-on)
 * [Events](https://github.com/iAmGio/chorus/wiki/Events)
 * [Translations](https://github.com/iAmGio/chorus/wiki/Translations)
