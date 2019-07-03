@@ -11,6 +11,8 @@ area.getParagraph(index);
 area.insertText(position, text);
 area.replaceText(start, end, text);
 area.deleteText(start, end);
+area.saveFile();
+area.refresh();
 ```
 
 **IMPORTANT!** Do not call `setStyle` or `setStyleClass` since it would case errors during previews. Use `addStyleClass` instead.
