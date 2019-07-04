@@ -30,7 +30,7 @@ Example:
 
 ```js
 function onTabOpen(tab) {
-    loadStylesheet(new File('style.css', getFolder()), tab.area)
+    loadStylesheet('style.css', tab.area);
 }
 
 function onHighlightingUpdate(area) {
