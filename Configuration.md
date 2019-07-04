@@ -23,6 +23,8 @@ key2:
 
 If the config already exists, `createConfig` will just load it.
 
+If you want to load an external YAML file, call `loadConfig(file)`, where `file` is either a relative path starting from add-on's folder or a `File` instance.
+
 After that, it is possible to get the config instance by calling `getConfig()`, which gives access to the following methods:   
 `get(key)` - value as object   
 `getInt(key)` - value as integer   
@@ -35,4 +37,21 @@ After that, it is possible to get the config instance by calling `getConfig()`, 
 `store()` - saves and reloads the configuration   
 `reload()` - reloads the configuration   
 
-**TODO:** add keys to settings window
+# Interacting from settings
+
+In just one function, Chorus will be able to add your configuration to the settings window.   
+It's just needed to call `allowSettings(b)`, passing `true` as parameter. This will take every key (except those starting with an underscore) and will automatically generate its setting section.
+
+Example:   
+```yml
+string_example: Hello
+number_example: 10
+boolean_example: true
+list_example:
+- a
+- b
+- c
+_this_is_not_included: abc
+```
+
+![Result](https://i.imgur.com/toPS6e3.png)
