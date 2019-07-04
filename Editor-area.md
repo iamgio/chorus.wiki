@@ -53,13 +53,7 @@ Magic!
 
 # Area events
 
-It is possible to create listeners for every time the text is modified just by calling `addAreaEvent(action)`, where `action` is a function with two parameters: `change` and `area`, like this:
-
-```js
-addAreaEvent(function (change, area) {
-    // Code here
-})
-```
+It is possible to create listeners for every time the text is modified inside the `onAreaTextChange(change, area)` event.
 
 `change` has some useful properties:
 * `position` (int) - index where the change happened at
