@@ -1,5 +1,5 @@
 This is the official wiki for **Chorus' JavaScript API**.   
-The API has not been released yet (coming with Chorus 1.3).
+The API has not been officially released yet (coming with Chorus 1.3).
 
 &nbsp;
 <p align="center">
