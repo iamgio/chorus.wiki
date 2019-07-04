@@ -23,7 +23,7 @@ key2:
 
 If the config already exists, `createConfig` will just load it.
 
-If you want to load an external YAML file, call `loadConfig(file)`, where `file` is either a relative path starting from add-on's folder or a `File` instance.
+If you want to **load an external YAML file**, call `loadConfig(file)`, where `file` is either a relative path starting from add-on's folder or a `File` instance.
 
 After that, it is possible to get the config instance by calling `getConfig()`, which gives access to the following methods:   
 `get(key)` - value as object   
