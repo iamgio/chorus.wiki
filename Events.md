@@ -5,6 +5,7 @@ They are: (list will expand)
 * `onLoad()`: called once the add-on is loaded
 * `onInit()`: called once Chorus is fully initialized
 * `onClose()`: called once Chorus is closed
+* `onDisable()`: called once the add-on is disabled. NOT called by `onClose()`.
 * `onDropMenuOpen(type, menu)`: called when a drop-menu is opened. `type` is a string which refers to a unique identifier of the menu. `menu` is the menu itself.
 * `onTabOpen(tab)`: called when a new file is opened in the editor.
 * `onAreaTextChange(change, area)`: called every time a text in an editor area is changed.
