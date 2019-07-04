@@ -7,6 +7,7 @@ They are: (list will expand)
 * `onClose()`: called once Chorus is closed
 * `onDropMenuOpen(type, menu)`: called when a drop-menu is opened. `type` is a string which refers to a unique identifier of the menu. `menu` is the menu itself.
 * `onTabOpen(tab)`: called when a new file is opened in the editor.
+* `onAreaTextChange(change, area)`: called every time a text in an editor area is changed.
 * `onHighlightingUpdate(area)`: called whenever an editor area updates its highlighting.
 
 Example code:
