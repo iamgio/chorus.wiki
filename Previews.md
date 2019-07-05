@@ -108,3 +108,5 @@ Remember to load [stylesheets](https://github.com/iAmGio/chorus/wiki/Stylesheets
 ```
 
 ![Result 2](https://i.imgur.com/cB1r6cc.png)
+
+**IMPORTANT!** For text areas that generate a flow for each line, take a look at `generateFlowList(textArea, menu)` which returns a list of `TextFlow`s
