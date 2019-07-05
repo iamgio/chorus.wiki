@@ -64,8 +64,8 @@ function onDropMenuOpen(type, menu) {
             previewMenu.bind(textfield1, 0);
             previewMenu.bind(textfield2, 1)
             previewMenu.layoutX = x;
-            previewMenu.layoutY = y
-            previewMenu.show()
+            previewMenu.layoutY = y;
+            previewMenu.show();
         })
     }
 }
