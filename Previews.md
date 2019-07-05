@@ -54,7 +54,7 @@ Finally, make the preview actionable from a drop-menu button ([see wiki page](ht
 ```js
 function onDropMenuOpen(type, menu) {
     if (type == 'previews') {
-        menu.addButton('Test preview', function (area, x, y) {
+        menu.addButton('My preview', function (area, x, y) {
             var textfield1 = new TextField();
             var textfield2 = new TextField();
             var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], function (flow, index) {
