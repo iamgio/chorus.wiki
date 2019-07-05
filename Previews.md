@@ -79,3 +79,32 @@ runLater(function() {
 ```
 
 **NOTE!** `getSelectedText()` is a built-in function that gets text inside selection (if there is one). Otherwhise, it will return the string value hovered by the caret. Otherwhise, an empty string.
+
+Let's play a bit with text flows:
+```js
+function (flow, index) {
+    flow.textAlignment = TextAlignment.CENTER;
+    flow.layoutY = previewMenu.prefHeight / 2 + 25 * (index - 1)
+    flow.styleClass.add('my-text-flow');
+    flow.styleClass.add('my-text-flow-' + index);
+}
+```
+
+Remember to load [stylesheets](https://github.com/iAmGio/chorus/wiki/Stylesheets)!
+
+```css
+.my-text-flow .label {
+    -fx-font-family: "Minecraft";
+    -fx-font-size: 25;
+}
+
+.my-text-flow-0 {
+    -fx-effect: dropshadow(gaussian, red, 10, 0, 0, 0);
+}
+
+.my-text-flow-1 {
+    -fx-effect: dropshadow(gaussian, green, 10, 0, 0, 0);
+}
+```
+
+![Result 2](https://i.imgur.com/cB1r6cc.png)
