@@ -27,11 +27,13 @@ function (flow, index) {
 }
 ```
 
-Well we have almost finished, but you'd notice that, if you type anything, the preview won't update. It's because we haven't set bindings.
+Well we have almost finished but, if you type anything, the preview won't update. It's because we haven't set bindings.
 
 `PreviewMenu#bind` has two overloads:
 * `bind(property, index)` - Takes a JavaFX property (i.e `textfield.textProperty()`) and flow index
 * `bind(control, index)`  - Takes a JavaFX text control and flow index. Calls the previous method with `control.textProperty()` parameter
+
+For more complex bindings, there is the `PreviewMenu#listen(property, action)` method.
 
 ```js
 var textfield1 = new TextField();
@@ -47,4 +49,33 @@ previewMenu.show();
 
 ![Result 1](https://i.imgur.com/f7KRLDR.png)
 
-**TODO**
+Finally, make the preview actionable from a drop-menu button ([see wiki page](https://github.com/iAmGio/chorus/wiki/Drop-menus)):
+
+```js
+function onDropMenuOpen(type, menu) {
+    if (type == 'previews') {
+        menu.addButton('Test preview', function (area, x, y) {
+            var textfield1 = new TextField();
+            var textfield2 = new TextField()
+            var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], function (flow, index) {
+                flow.textAlignment = TextAlignment.CENTER;
+                flow.layoutY = 50 + index * 30;
+            }, 2);
+            previewMenu.bind(textfield1, 0);
+            previewMenu.bind(textfield2, 1)
+            previewMenu.layoutX = x;
+            previewMenu.layoutY = y
+            previewMenu.show()
+        })
+    }
+}
+```
+
+Now you may want to automatically insert selected text into one of the text fields. You can do this by settings its text value to the value of `getSelectedText()` inside of a `runLater` block:
+```js
+runLater(function() {
+    textfield1.text = getSelectedText();
+})
+```
+
+**NOTE!** `getSelectedText()` is a built-in function that gets text inside selection (if there is one). Otherwhise, it will return the string value hovered by the caret. Otherwhise, an empty string.
