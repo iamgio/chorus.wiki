@@ -15,6 +15,7 @@ var textfield2 = new TextField();
 var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], function (flow, index) {
    // ...
 }, 2 /* in this case, this could be omitted */);
+previewMenu.show();
 ```
 
 Now we can work on `initFlow`. The first parameter, `flow` is an instance of a JavaFX `TextFlow`, which can be considered as a succession of `Text`s.
@@ -26,7 +27,24 @@ function (flow, index) {
 }
 ```
 
-![Result 1](https://i.imgur.com/f7KRLDR.png)
+Well we have almost finished, but you'd notice that, if you type anything, the preview won't update. It's because we haven't set bindings.
 
+`PreviewMenu#bind` has two overloads:
+* `bind(property, index)` - Takes a JavaFX property (i.e `textfield.textProperty()`) and flow index
+* `bind(control, index)`  - Takes a JavaFX text control and flow index. Calls the previous method with `control.textProperty()` parameter
+
+```js
+var textfield1 = new TextField();
+var textfield2 = new TextField()
+var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], function (flow, index) {
+    flow.textAlignment = TextAlignment.CENTER;
+    flow.layoutY = 50 + index * 30;
+});
+previewMenu.bind(textfield1, 0);
+previewMenu.bind(textfield2, 1);
+previewMenu.show();
+```
+
+![Result 1](https://i.imgur.com/f7KRLDR.png)
 
 **TODO**
