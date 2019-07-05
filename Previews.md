@@ -71,7 +71,7 @@ function onDropMenuOpen(type, menu) {
 }
 ```
 
-Now you may want to automatically insert selected text into one of the text fields. You can do this by settings its text value to the value of `getSelectedText()` inside of a `runLater` block:
+Now you may want to automatically insert selected text into one of the text fields. You can do this by setting its text value to the value of `getSelectedText()` inside of a `runLater` block:
 ```js
 runLater(function() {
     textfield1.text = getSelectedText();
@@ -109,4 +109,4 @@ Remember to load [stylesheets](https://github.com/iAmGio/chorus/wiki/Stylesheets
 
 ![Result 2](https://i.imgur.com/cB1r6cc.png)
 
-**IMPORTANT!** For text areas that generate a flow for each line, take a look at `generateFlowList(textArea, menu)` which returns a list of `TextFlow`s
+**IMPORTANT!** For text areas that generate a flow for each line, take a look at `generateFlowList(textArea, menu)` which returns a list of `TextFlow`s.
