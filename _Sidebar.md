@@ -12,6 +12,7 @@
 # Menus
 * [Drop-menu](https://github.com/iAmGio/chorus/wiki/Drop-menus)
 * [Menu bar](https://github.com/iAmGio/chorus/wiki/Menu-bar)
+* [Previews](https://github.com/iAmGio/chorus/wiki/Previews)
 
 # Other
 * [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
