@@ -33,7 +33,7 @@ Well we have almost finished but, if you type anything, the preview won't update
 * `bind(property, index)` - Takes a JavaFX property (i.e `textfield.textProperty()`) and flow index
 * `bind(control, index)`  - Takes a JavaFX text control and flow index. Calls the previous method with `control.textProperty()` parameter
 
-For more complex bindings, there is the `PreviewMenu#listen(property, action)` method.
+For more complex bindings, there is the `listen(property, action)` top-level function.
 
 ```js
 var textfield1 = new TextField();
