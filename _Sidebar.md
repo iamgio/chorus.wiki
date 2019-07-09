@@ -17,3 +17,4 @@
 
 # Other
 * [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
+* [GUI formats](https://github.com/iAmGio/chorus/wiki/GUI-formats)
