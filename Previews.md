@@ -84,7 +84,7 @@ Let's play a bit with text flows:
 ```js
 function (flow, index) {
     flow.textAlignment = TextAlignment.CENTER;
-    flow.layoutY = previewMenu.image.minHeight / 2 + 25 * (index - 1)
+    flow.layoutY = previewMenu.image.background.height / 2 + 25 * (index - 1)
     flow.styleClass.add('my-text-flow');
     flow.styleClass.add('my-text-flow-' + index);
 }
