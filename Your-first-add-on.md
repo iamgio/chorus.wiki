@@ -13,3 +13,12 @@ Optionally, it is possible to define credits from inside the code by overriding 
 ```js
 credits = 'iAmGio'
 ```
+
+# Development mode
+
+If you're developing an add-on, consider enabling development mode by running the JAR executable passing `-dev=true` as parameter. Example:   
+`java -jar chorus-x.y.z.jar -dev=true`
+
+This will make you able to force-reload add-ons by typing `reload addon_name` from command line.
+
+**IMPORTANT!** Remember to quit development mode when not needed, as it creates a new thread to read input.
