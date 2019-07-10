@@ -20,5 +20,6 @@ If you're developing an add-on, consider enabling development mode by running th
 `java -jar chorus-x.y.z.jar -dev=true`
 
 This will make you able to force-reload add-ons by typing `reload addon_name` from command line.
+The reload will call `onDisable()`, reset global variables and call `onLoad()`. `onInit()` won't be called.
 
 **IMPORTANT!** Remember to quit development mode when not needed, as it creates a new thread to read input.
