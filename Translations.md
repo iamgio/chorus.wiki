@@ -8,7 +8,7 @@ function onLoad() {
         'messages.hello': {
             en: 'Hello in English',
             it: 'Ciao in italiano',
-            de: 'Hello auf Deutsch'
+            de: 'Hallo auf Deutsch'
         },
         'other': {
             ...
