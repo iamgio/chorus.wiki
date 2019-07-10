@@ -16,7 +16,7 @@ credits = 'iAmGio'
 
 # Development mode
 
-If you're developing an add-on, consider enabling development mode by running the JAR executable passing `-dev=true` as parameter. Example:   
+If you're developing an add-on, consider enabling development mode by running the JAR executable with `-dev=true` as argument. Example:   
 `java -jar chorus-x.y.z.jar -dev=true`
 
 This will make you able to force-reload add-ons by typing `reload addon_name` from command line.
