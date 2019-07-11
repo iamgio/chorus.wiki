@@ -1,0 +1,22 @@
+In Chorus, a **view** is an additional window. From JavaScript, a view can be instantiated by calling `View(title, image, width, height, isResizable)`.
+* `title` is a string that represents the title on the top of the window
+* `image` is an `Image(path)` instance which represents the window icon
+* `width` and `height` represent initial size of the window
+* `isResizable` defines whether the window can be manually resized or not.
+
+When a `View` is instantiated, the internal components are generated. Then you just need to show it by calling `View#setRoot(root)`, where root is a JavaFX node.
+
+```js
+var image = new Image('chorus.png'); // Starts from add-on folder
+var view = new View('Example view', image, 500, 300, false);
+var vbox = new VBox();
+vbox.alignment = Alignment.CENTER;
+var imageView = new ImageView(image);
+imageView.preserveRatio = true;
+imageView.fitHeight = view.height;
+vbox.children.add(imageView);
+vbox.styleClass.add('pane'); // "pane" is an internally styled class
+view.setRoot(vbox);
+```
+
+![Result](https://i.imgur.com/yvNII6V.png)
