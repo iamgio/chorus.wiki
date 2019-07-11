@@ -19,4 +19,4 @@ vbox.styleClass.add('pane'); // "pane" is an internally styled class
 view.setRoot(vbox);
 ```
 
-![Result](https://i.imgur.com/yvNII6V.png)
+![Result](https://i.imgur.com/xibu4zq.png)
