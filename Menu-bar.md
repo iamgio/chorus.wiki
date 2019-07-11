@@ -22,10 +22,7 @@ function onInit() {
 
 Want to get instance of an existing button? Call `getMenuBarButton(id)` (built-in IDs are `file`, `edit` and `help`).
 
-We can also set an accelerator (key combination) for the button by instantiating a `KeyCombination` this way:
-`new KeyCombination(key, modifiers)`, where:
-* `key` is the main key required to trigger the combination as a string, e.g `A`, `J`, `UP`, etc
-* `modifiers` can be a string (1 modifier) or an array (1+ modifiers) containing key modifiers such as `shift`, `control` (or `ctrl`) and `alt`.
+We can also set an accelerator (key combination) for the button by instantiating a `KeyCombination` ([see here](https://github.com/iAmGio/chorus/wiki/Key-combinations)).
 
 Final example:
 
