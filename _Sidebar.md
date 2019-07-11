@@ -19,3 +19,4 @@
 * [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
 * [Views](https://github.com/iAmGio/chorus/wiki/Views)
 * [GUI formats](https://github.com/iAmGio/chorus/wiki/GUI-formats)
+* [Key combinations](https://github.com/iAmGio/chorus/wiki/Key-combinations)
