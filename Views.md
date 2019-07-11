@@ -1,6 +1,6 @@
 In Chorus, a **view** is an additional window. From JavaScript, a view can be instantiated by calling `View(title, image, width, height, isResizable)`.
 * `title` is a string that represents the title on the top of the window
-* `image` is an `Image(path)` instance which represents the window icon
+* `image` is an `Image(path)` instance which represents the window icon. Can be `null` for no icon
 * `width` and `height` represent initial size of the window
 * `isResizable` defines whether the window can be manually resized or not.
 
