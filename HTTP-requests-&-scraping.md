@@ -2,7 +2,7 @@ Chorus uses [JSoup](https://jsoup.org/) to handle HTTP requests and parse web co
 * `url` is a string which refers to the target URL.
 * `data` is an optional map which contains connection parameters.
 
-To define an user-agent, override `userAgent`'s value before the request.
+To define a user-agent, override `userAgent`'s value before the request.
 
 Once a connection has been established, it's possible to launch a GET request via `.get()` or POST via `.post()`. Both return a `Document` instance.
 
