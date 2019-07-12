@@ -15,7 +15,7 @@ Example (GET):
 ```js
 userAgent = 'Mozilla/5.0';
 try {
-    var document = connect('https://www.spigotmc.org/frums/').get();
+    var document = connect('https://www.spigotmc.org/forums/').get();
     var latestPosts = document.getElementsByClass('profilePostList').first();
     var latestPost = latestPosts.getElementsByClass('threadListItem').first();
     var authorName = latestPost.attr('data-author');
