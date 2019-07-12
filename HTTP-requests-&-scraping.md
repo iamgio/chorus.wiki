@@ -22,6 +22,6 @@ try {
     var title = latestPost.getElementsByClass('title').text();
     print('Latest post: ' + title + ' by ' + authorName);
 } catch (err) {
-    print('An error occurred')
+    print('An error occurred');
 }
 ```
