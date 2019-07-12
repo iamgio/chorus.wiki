@@ -20,3 +20,4 @@
 * [Views](https://github.com/iAmGio/chorus/wiki/Views)
 * [GUI formats](https://github.com/iAmGio/chorus/wiki/GUI-formats)
 * [Key combinations](https://github.com/iAmGio/chorus/wiki/Key-combinations)
+* [HTTP requests & scraping](https://github.com/iAmGio/chorus/wiki/HTTP-requests-&-scraping)
