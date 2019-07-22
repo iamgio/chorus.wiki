@@ -13,8 +13,8 @@ Optionally, it is possible to define add-on info from inside the code by overrid
 ```js
 credits = 'iAmGio';
 version = '1.0'; // Should not be omitted
-description = 'Sample add-on'
-image = 'https://i.imgur.com/JQvUs7b.png'
+description = 'Sample add-on';
+image = 'https://i.imgur.com/JQvUs7b.png'; // Will be resized to 64x64
 ```
 
 This information will be shown in the 'My add-ons' view.
