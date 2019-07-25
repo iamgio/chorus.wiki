@@ -1,3 +1,5 @@
+# Translation schemes
+
 You can choose either to allow the user to translate strings manually via configurations, or to implement translation schemes, similar to the ones used internally.
 
 It's required to override value of `translationMap` to a string-map map like this:
@@ -25,3 +27,20 @@ Then, you can access translations anywhere by using `translate(key)`:
 ```js
 print(translate('messages.hello'))
 ```
+
+# Translations from web
+
+Chorus has a built-in library for translating text using [reverso.net](http://reverso.net).   
+You just need to load the `chorus_translate` API:
+```js
+load(chorus_translate);
+```
+
+After that you can translate text by calling `translateForWeb(from, to, text)`. Example:
+```js
+translateFromWeb('it', 'en', 'Ciao a tutti, grazie per aver usato Chorus!');
+```
+Output:   
+`Hi everyone, thanks for using Chorus!`
+
+Note that this feature should not be overused.
