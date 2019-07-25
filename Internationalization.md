@@ -43,4 +43,6 @@ translateFromWeb('it', 'en', 'Ciao a tutti, grazie per aver usato Chorus!');
 Output:   
 `Hi everyone, thanks for using Chorus!`
 
-Note that this feature should not be overused.
+**NOTE!** It's suggested to fetch translations asynchronously via `runAsync(action)`.
+
+Note that this feature should **not** be overused.
