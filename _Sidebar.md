@@ -2,7 +2,7 @@
 * [Your first add-on](https://github.com/iAmGio/chorus/wiki/Your-first-add-on)
 * [Configuration](https://github.com/iAmGio/chorus/wiki/Configuration)
 * [Events](https://github.com/iAmGio/chorus/wiki/Events)
-* [Translations](https://github.com/iAmGio/chorus/wiki/Translations)
+* [Internationalization](https://github.com/iAmGio/chorus/wiki/Internationalization)
 * [Stylesheets](https://github.com/iAmGio/chorus/wiki/Stylesheets)
 
 # Editor
