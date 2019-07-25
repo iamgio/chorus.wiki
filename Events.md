@@ -11,6 +11,8 @@ They are: (list will expand)
 * `onTabOpen(tab)`: called when a new file is opened in the editor.
 * `onAreaTextChange(change, area)`: called every time a text in an editor area is changed.
 * `onHighlightingUpdate(area)`: called whenever an editor area updates its highlighting.
+* `onInfoBoxOpen(box)`: called whenever an information box is opened.
+* `onInfoBoxContentUpdate(box)`: called when an information box text changes (commonly after a connection).
 
 Example code:
 ```js
