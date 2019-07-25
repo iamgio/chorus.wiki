@@ -18,4 +18,6 @@ function onInfoBoxOpen(box) {
 
 However, after running this sample you'll notice that the text changes because of an ongoing HTTP connection. You can easily prevent the connection to start by setting `box.callUpdate` to false.
 
+![Result](https://i.imgur.com/QkSKMUS.png)
+
 If you want to handle the box **after** the update, you can create a listener for `onInfoBoxContentUpdate(box)`.
