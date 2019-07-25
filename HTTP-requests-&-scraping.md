@@ -25,3 +25,7 @@ try {
     print('An error occurred');
 }
 ```
+
+# JSON
+
+Chorus has also its own JSON parser. You just need to call the `json(json)` function, where the parameters can be either a JSON string or an URL. It will return a JSONObject from the JSONSimple library.
