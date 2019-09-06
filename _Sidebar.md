@@ -13,6 +13,7 @@
 * [Drop-menu](https://github.com/iAmGio/chorus/wiki/Drop-menus)
 * [Menu bar](https://github.com/iAmGio/chorus/wiki/Menu-bar)
 * [Previews](https://github.com/iAmGio/chorus/wiki/Previews)
+* [Insert menu](https://github.com/iAmGio/chorus/wiki/Insert-menu)
 * [Information boxes](https://github.com/iAmGio/chorus/wiki/Information-boxes)
 * [Custom menu](https://github.com/iAmGio/chorus/wiki/Custom-menu)
 
