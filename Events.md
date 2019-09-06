@@ -16,8 +16,6 @@ They are: (list will expand)
 
 Example code:
 ```js
-load(chorus_js_api);
-
 function onLoad() {
     print('I have been initialized');
 }
