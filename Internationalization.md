@@ -40,7 +40,7 @@ After that you can translate text by calling `translateForWeb(from, to, text)`. 
 ```js
 translateFromWeb('it', 'en', 'Ciao a tutti, grazie per aver usato Chorus!');
 ```
-Output:   
+Result:   
 `Hi everyone, thanks for using Chorus!`
 
 **NOTE!** It's suggested to fetch translations asynchronously via `runAsync(action)`.
