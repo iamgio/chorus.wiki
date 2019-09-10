@@ -17,4 +17,11 @@ function onAreaTextChange(change, area) {
 ```
 
 # Custom values
-To do...
+To use custom values with an insert menu, you just need to pass an array of `InsertMenuMember`s to the `InsertMenu` constructor. A member can be instantiated this way: `new InsertMenuMember(name, icons)`, where `name` is the name displayed and `icons` is an optional array of `Image`s.
+```js
+var menu = new InsertMenu([
+    new InsertMenuMember('Member 1', [new Image('1.png')]),
+    new InsertMenuMember('Member 2'),
+    new InsertMenuMember('Member 3', [new Image('3.png'), new Image('4.png')])
+]);
+```
