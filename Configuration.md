@@ -32,7 +32,7 @@ After that, it is possible to get the config instance by calling `getConfig()`, 
 `getList(key)` - value as object list   
 `getMap(key)` - value as string-to-object map   
 `getKeys()` - set of keys   
-`save(key, value)` - sets value and saves   
+`set(key, value)` - sets value and saves   
 `setWithoutSaving(key, value)` - sets value and does not save   
 `store()` - saves and reloads the configuration   
 `reload()` - reloads the configuration   
