@@ -18,6 +18,7 @@
 * [Custom menu](https://github.com/iAmGio/chorus/wiki/Custom-menu)
 
 # Other
+* [Notifications](https://github.com/iAmGio/chorus/wiki/Notifications)
 * [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
 * [Views](https://github.com/iAmGio/chorus/wiki/Views)
 * [GUI formats](https://github.com/iAmGio/chorus/wiki/GUI-formats)
