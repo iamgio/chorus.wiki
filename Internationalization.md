@@ -45,4 +45,4 @@ Result:
 
 **NOTE!** It's suggested to fetch translations asynchronously via `runAsync(action)`.
 
-Note that this feature should **not** be overused.
+Note that this feature should **not** be overused and that Reverso's script may change.
