@@ -22,7 +22,7 @@ var textfield = new TextField();
 textfield.promptText = 'Name';
 var button = new Button('Hello!');
 button.setOnAction(function (e) {
-    print('Hello, ' + textfield.text + '!');
+    alert('Hello, ' + textfield.text + '!');
 })
 menu.children.addAll(textfield, button);
 ```
