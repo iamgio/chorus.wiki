@@ -20,6 +20,7 @@
 # Other
 * [Notifications](https://github.com/iAmGio/chorus/wiki/Notifications)
 * [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
+* [Pop-ups](https://github.com/iAmGio/chorus/wiki/Pop-ups)
 * [Views](https://github.com/iAmGio/chorus/wiki/Views)
 * [GUI formats](https://github.com/iAmGio/chorus/wiki/GUI-formats)
 * [Key combinations](https://github.com/iAmGio/chorus/wiki/Key-combinations)
