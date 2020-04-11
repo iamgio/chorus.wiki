@@ -11,7 +11,7 @@ By having an `Element` (`Document` is a sub-class), JSoup allows to start scrapi
 > **Chorus is not responsible for any wrong use of the scraping system.**
 
 
-Example (GET):
+Example which fetches the latest posts from the [Spigot](https://spigotmc.org/) forums (GET):
 ```js
 userAgent = 'Mozilla/5.0';
 try {
@@ -20,9 +20,9 @@ try {
     var latestPost = latestPosts.getElementsByClass('threadListItem').first();
     var authorName = latestPost.attr('data-author');
     var title = latestPost.getElementsByClass('title').text();
-    print('Latest post: ' + title + ' by ' + authorName);
+    alert('Latest post: ' + title + ' by ' + authorName);
 } catch (err) {
-    print('An error occurred');
+    error('An error occurred');
 }
 ```
 
