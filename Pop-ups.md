@@ -1,5 +1,5 @@
 In Chorus, a pop-up is like a post-it which is attached to the screen and remains in its place until it's removed.   
-There are three types of pop-ups: _Text_, _TextFlow_ and _Image_. All of them have X and Y coordinates which refer to **screen* coordinates instead of scene ones.   
+There are three types of pop-ups: _Text_, _TextFlow_ and _Image_. All of them have X and Y coordinates which refer to **screen** coordinates instead of scene ones.   
 A pop-up can be removed by calling `hide()` on its instance.
 
 ## Text pop-up
