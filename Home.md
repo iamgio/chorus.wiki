@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://i.imgur.com/3pXXomv.png" alt="API Image" width="300"/>
+  <img src="https://i.imgur.com/3pXXomv.png" alt="API Logo" width="300"/>
 </p>
 &nbsp;
 
 This is the official wiki for **Chorus' JavaScript API**.   
-The API has not been officially released yet (coming with Chorus 1.3).
+The add-on support is available on Chorus 1.3 and above.
 
-You can find examples on the [chorus-addons](https://github.com/iAmGio/chorus-addons) repository.
+Check out the **[add-on repository](https://github.com/iAmGio/chorus-addons)** if you want to **download** or **upload** add-ons.
