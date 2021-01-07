@@ -1,6 +1,6 @@
 Let's create our first add-on for Chorus: go to `{chorus dir}/addons` and create a `.js` file named after your add-on's name (i.e. `myaddon.js`), then open it with any text editor.
 
-Unfortunately, the engine is able to run ES5 code only.
+In order to keep every add-on's retrocompatibility down to 1.8, the engine is able to run **ES5 code only**.
 
 The first line must include:
 
