@@ -8,10 +8,10 @@ The first line must include:
 load(chorus_js_api);
 ```
 
-`load` is a useful function included in Nashorn engine which allows to import external JS files.
-`chorus_js_api` is a constant which refers to the API bundled in the application JAR.
+`load` is a useful function included in Nashorn (the built-in engine Java uses to run JavaScript code) which allows to import external JS files.
+`chorus_js_api` is a constant that refers to the API bundled in the application JAR.
 
-Optionally (but highly recommended), it is possible to define add-on info from inside the code by overriding their values:
+Optionally (but highly recommended), define add-on info from inside the code by overriding their values:
 
 ```js
 credits = 'iAmGio';
