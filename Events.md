@@ -1,11 +1,10 @@
-There are some functions called by the program which can be called _events_.
-
+Functions called by the program under certain circumstances are called _events_.  
 They are: (list will expand)
 
 * `onLoad()`: called once the add-on is loaded
 * `onInit()`: called once Chorus is fully initialized
 * `onClose()`: called once Chorus is closed
-* `onDisable()`: called once the add-on is manually disabled. NOT called by `onClose()`.
+* `onDisable()`: called once the add-on is manually disabled. NOT called by `onClose()`. [currently unsupported]
 * `onKeyPress(event)`: called every time a key or a key combination is pressed. `event` refers to a JavaFX `KeyEvent`.
 * `onDropMenuOpen(type, menu)`: called when a drop-menu is opened. `type` is a string which refers to the unique identifier of the menu. `menu` is the menu itself.
 * `onTabOpen(tab)`: called when a new file is opened in the editor.
