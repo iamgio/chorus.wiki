@@ -1,7 +1,7 @@
 Let's create our first add-on: head to `{chorus dir}/addons` and create a `.js` file named after your add-on's name (i.e. `myaddon.js`) and open it with any text editor.
 
 > In order to keep every add-on's retrocompatibility down to Java 1.8, the engine is able to run **ES5 code only**.  
-If you wish to manually add ES6 support (Java 1.9 and up), run the program with the `--language=es6` argument.  
+If you wish to manually add ES6 support (Java 1.9 and up), run the program with the `nashorn.args=--language=es6` argument.  
 
 The first line must include:
 
