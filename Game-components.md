@@ -14,7 +14,7 @@ Returns the enum name, uppercase and spaces replaced by underscores (e.g. `OAK_P
 Inherited by all components.  
 Returns the name capitalized and with spaces (e.g. `Oak planks`).
 
-# icons
+## icons
 Inherited by all component except `Sound`.  
 Returns a list of JavaFX `Image`s.  
 Its size can be either 0 or 1 from 1.13 upwards, but can be any on 1.12 items.
