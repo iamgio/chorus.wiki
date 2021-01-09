@@ -17,6 +17,9 @@
 * [Information boxes](https://github.com/iAmGio/chorus/wiki/Information-boxes)
 * [Custom menu](https://github.com/iAmGio/chorus/wiki/Custom-menu)
 
+# Minecraft
+* [Game components](https://github.com/iAmGio/chorus/wiki/Game-components)
+
 # Other
 * [Notifications](https://github.com/iAmGio/chorus/wiki/Notifications)
 * [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
