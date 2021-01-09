@@ -6,8 +6,8 @@ First of all, define a `GUIFormat` object, which constructor is `GUIFormat(getNa
 
 While `getName` returns a string and `getRows` returns an integer, `getItems` returns a list of `GUIFormatItem`, which constructor is: `GUIFormatItem(position, item, meta)`.
 * `position` is an instance of `GUIFormatPosition` which takes either a slot number, or a x and y.
-* `item` is the string name of item; examples: `bed`, `WOOL`, `iron door`, `acacia_boat`
-* `meta` is an integer representing the meta value of the item, works on 1.12 (and lower) only
+* `item` is the string name of item (or even ID on 1.12); examples: `bed`, `WOOL`, `iron door`, `acacia_boat`, `131`.
+* `meta` is an integer representing the meta value of the item, works on 1.12 only.
 
 Finally, enable the format by calling `format.setActive(name)`, where `name` is used to recognize the format in case any error occurs (e.g. _ChestCommands_).
 
