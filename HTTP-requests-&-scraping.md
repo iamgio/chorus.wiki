@@ -1,3 +1,5 @@
+# Scraping
+
 Chorus uses [JSoup](https://jsoup.org/) to handle HTTP requests and parse web content. From JavaScript, a connection can be established by calling `connect(url, data)`, where:
 * `url` is a string which refers to the target URL.
 * `data` is an optional map which contains connection parameters.
@@ -24,6 +26,13 @@ try {
 } catch (err) {
     error('An error occurred');
 }
+```
+
+# Open web pages
+
+A web page can be opened with the user's favorite browser by calling:
+```js
+chorus.hostServices.showDocument(url);
 ```
 
 # JSON
