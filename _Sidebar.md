@@ -19,6 +19,7 @@
 
 # Minecraft
 * [Game components](https://github.com/iAmGio/chorus/wiki/Game-components)
+* [Ticks](https://github.com/iAmGio/chorus/wiki/Ticks)
 
 # Other
 * [Notifications](https://github.com/iAmGio/chorus/wiki/Notifications)
