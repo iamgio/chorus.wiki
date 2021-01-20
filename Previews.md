@@ -91,7 +91,7 @@ function (flow, index) {
 }
 ```
 
-Remember to load [stylesheets](https://github.com/iAmGio/chorus/wiki/Stylesheets)!
+Remember to load [stylesheets](https://github.com/iAmGio/chorus/wiki/Stylesheets) if needed:
 
 ```css
 .my-text-flow .label {
