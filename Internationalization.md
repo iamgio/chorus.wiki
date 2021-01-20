@@ -1,8 +1,8 @@
 # Translation schemes
 
-You can choose either to allow the user to translate strings manually via configurations, or to implement translation schemes, similar to the ones used internally.
+You can choose to either allow the user to translate strings manually via [configurations](https://github.com/iAmGio/chorus/wiki/Configuration), or implement translation schemes, similar to the ones used internally.
 
-It's required to override value of `translationMap` to a string-map map like this:
+It's required to override the value of `translationMap` to a string-map map like this:
 
 ```js
 function onLoad() {
@@ -25,7 +25,7 @@ As you can see, the values of `translationMap` are other maps built by language 
 
 Then, you can access translations anywhere by using `translate(key)`:
 ```js
-print(translate('messages.hello'))
+print(translate('messages.hello'));
 ```
 
 # Translations from web
@@ -45,4 +45,4 @@ Result:
 
 **NOTE!** It's suggested to fetch translations asynchronously via `runAsync(action)`.
 
-Note that this feature should **not** be overused and that Reverso's script may change.
+Note that this feature should **not** be overused and that Reverso's script may change at any time.
