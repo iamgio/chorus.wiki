@@ -41,7 +41,7 @@ After that you can translate text by calling `translateForWeb(from, to, text)`. 
 translateFromWeb('ita', 'eng', 'Ciao a tutti, grazie per aver usato Chorus!');
 ```
 Result:   
-`Hi everyone, thanks for using Chorus!`
+`Hello everyone, thank you for using Chorus!`
 
 **NOTE!** It's suggested to fetch translations asynchronously via `runAsync(action)`.
 
