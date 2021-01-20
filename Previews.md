@@ -18,7 +18,7 @@ var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfi
 previewMenu.show();
 ```
 
-Now we can work on `initFlow`. The first parameter, `flow` is an instance of a JavaFX `TextFlow`, which can be considered as a succession of `Text`s.
+Now we can work on the `initFlow` function. The first parameter, `flow`, is an instance of a JavaFX `TextFlow`, which can be considered as a succession of `Text`s.
 
 ```js
 function (flow, index) {
@@ -27,13 +27,13 @@ function (flow, index) {
 }
 ```
 
-Well we have almost finished but, if you type anything, the preview won't update. It's because we haven't set bindings.
+We are almost done but, if you type anything, the preview won't update. It's because we haven't set bindings.
 
-`PreviewMenu#bind` has two overloads:
+`PreviewMenu#bind` has two overload functions:
 * `bind(property, index)` - Takes a JavaFX property (i.e `textfield.textProperty()`) and flow index
 * `bind(control, index)`  - Takes a JavaFX text control and flow index. Calls the previous method with `control.textProperty()` parameter
 
-For more complex bindings, there is the `listen(property, action)` top-level function.
+For more complex bindings, check the `listen(property, action)` top-level function.
 
 ```js
 var textfield1 = new TextField();
@@ -49,7 +49,7 @@ previewMenu.show();
 
 ![Result 1](https://i.imgur.com/f7KRLDR.png)
 
-Finally, make the preview actionable from a drop-menu button ([see wiki page](https://github.com/iAmGio/chorus/wiki/Drop-menus)):
+Finally, let the user open the preview from a drop-menu button ([see wiki page](https://github.com/iAmGio/chorus/wiki/Drop-menus)):
 
 ```js
 function onDropMenuOpen(type, menu) {
@@ -71,7 +71,8 @@ function onDropMenuOpen(type, menu) {
 }
 ```
 
-Now you may want to automatically insert selected text into one of the text fields. You can do this by setting its text value to the value of `getSelectedText()` inside of a `runLater` block:
+You may want to automatically insert selected text into one of the text fields.   
+Just set the value of the text field to `getSelectedText()` inside of a `runLater` block:
 ```js
 runLater(function() {
     textfield1.text = getSelectedText();
@@ -80,7 +81,7 @@ runLater(function() {
 
 **NOTE!** `getSelectedText()` is a built-in function that gets text inside selection (if there is one). Otherwhise, it will return the string value hovered by the caret. Otherwhise, an empty string.
 
-Let's play a bit with text flows:
+Let's play with text flows:
 ```js
 function (flow, index) {
     flow.textAlignment = TextAlignment.CENTER;
