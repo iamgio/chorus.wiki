@@ -40,7 +40,8 @@ After that, it is possible to get the config instance by calling `getConfig()`, 
 # Interacting from settings
 
 In just one function, Chorus will be able to add your configuration to the settings window.   
-It's needed to call `allowSettings(true)` right after `createConfig`. This will take every key (except those starting with an underscore) and will automatically generate its own setting section.
+It's needed to call `allowSettings(true)` right after `createConfig`. This will take every key (except those starting with an underscore) and will automatically generate its own setting section.  
+Note that nested YAML keys are not supported.
 
 Example:   
 ```yml
