@@ -10,7 +10,7 @@ Creating custom previews from JavaScript is pretty easy. A preview menu can be s
 
 Example:
 ```js
-var textfield1 = new TextField(); // Represents javafx.scene.control.TextField
+var textfield1 = new TextField(); // javafx.scene.control.TextField
 var textfield2 = new TextField();
 var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], function (flow, index) {
    // ...
