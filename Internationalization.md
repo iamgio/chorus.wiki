@@ -38,7 +38,7 @@ load(chorus_translate);
 
 After that you can translate text by calling `translateForWeb(from, to, text)`. Example:
 ```js
-translateFromWeb('it', 'en', 'Ciao a tutti, grazie per aver usato Chorus!');
+translateFromWeb('ita', 'eng', 'Ciao a tutti, grazie per aver usato Chorus!');
 ```
 Result:   
 `Hi everyone, thanks for using Chorus!`
