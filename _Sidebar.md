@@ -8,6 +8,7 @@
 # Editor
 * [Tabs](https://github.com/iAmGio/chorus/wiki/Tabs)
 * [Editor area](https://github.com/iAmGio/chorus/wiki/Editor-area)
+* [Working with files](https://github.com/iAmGio/chorus/wiki/Working-with-files)
 
 # Menus
 * [Drop-menu](https://github.com/iAmGio/chorus/wiki/Drop-menus)
