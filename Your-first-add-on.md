@@ -1,7 +1,5 @@
 Let's create our first add-on: head to `{chorus dir}/addons` and create a `.js` file named after your add-on's name (i.e. `myaddon.js`) and open it with any text editor.
 
-> Please note that the engine has only recently started supporting ES6. All code in this wiki is going to be migrated soon.
-
 The first line must include:
 
 ```js
