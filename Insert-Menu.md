@@ -5,7 +5,7 @@ In this example, we are going to create an insert menu containing items, opened 
 function onAreaTextChange(change, area) {
     if(change.inserted == '.') {
         var menu = new InsertMenu(getItems());
-        menu.onSelect = function () {
+        menu.onSelect = () => {
             area.insertText(area.caretPosition, menu.selected);
         }
         var caretBounds = area.localCaretBounds;
