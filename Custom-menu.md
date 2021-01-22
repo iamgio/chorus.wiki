@@ -3,7 +3,7 @@ Chorus' API allows creating custom menus. As for custom previews, a basic knowle
 First of all, we will instantiate a `Menu` object, which constructor is: `Menu(title, isDraggable)`. The first one specifies the menu title, the second one defines whenever the menu is draggable or not (`false` if not specified).
 
 ```js
-var menu = new Menu('My custom menu', true);
+const menu = new Menu('My custom menu', true);
 ```
 
 This will create a new custom menu. Note that it is a JavaFX `VBox`, so we can define some properties:
@@ -18,9 +18,9 @@ menu.style = '-fx-padding: 0 0 10 0'; // Adds 10px to the bottom of the menu
 Now define children:
 
 ```js
-var textfield = new TextField();
+const textfield = new TextField();
 textfield.promptText = 'Name';
-var button = new Button('Hello!');
+const button = new Button('Hello!');
 button.setOnAction((e) => {
     alert('Hello, ' + textfield.text + '!');
 })
