@@ -5,5 +5,5 @@ It's possible to define a combination this way: `new KeyCombination(key, modifie
 
 Example:
 ```js
-var combination = new KeyCombination('I', ['ctrl', 'shift']);
+const combination = new KeyCombination('I', ['ctrl', 'shift']);
 ```
