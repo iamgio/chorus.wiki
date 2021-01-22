@@ -17,11 +17,11 @@ Example which fetches the latest posts from the [Spigot](https://spigotmc.org/) 
 ```js
 userAgent = 'Mozilla/5.0';
 try {
-    var document = connect('https://www.spigotmc.org/forums/').get();
-    var latestPosts = document.getElementsByClass('profilePostList').first();
-    var latestPost = latestPosts.getElementsByClass('threadListItem').first();
-    var authorName = latestPost.attr('data-author');
-    var title = latestPost.getElementsByClass('title').text();
+    const document = connect('https://www.spigotmc.org/forums/').get();
+    const latestPosts = document.getElementsByClass('profilePostList').first();
+    const latestPost = latestPosts.getElementsByClass('threadListItem').first();
+    const authorName = latestPost.attr('data-author');
+    const title = latestPost.getElementsByClass('title').text();
     alert('Latest post: ' + title + ' by ' + authorName);
 } catch (err) {
     error('An error occurred');
