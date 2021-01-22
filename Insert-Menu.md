@@ -4,11 +4,11 @@ In this example, we are going to create an insert menu containing items, opened 
 ```js
 function onAreaTextChange(change, area) {
     if(change.inserted == '.') {
-        var menu = new InsertMenu(getItems());
+        const menu = new InsertMenu(getItems());
         menu.onSelect = () => {
             area.insertText(area.caretPosition, menu.selected);
         }
-        var caretBounds = area.localCaretBounds;
+        const caretBounds = area.localCaretBounds;
         menu.layoutX = caretBounds.minX;
         menu.layoutY = caretBounds.minY;
         menu.show()
