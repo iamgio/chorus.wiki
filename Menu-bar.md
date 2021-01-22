@@ -3,7 +3,7 @@ Prefer menu bar over drop menu? Chorus' API supports that too.
 
 ```js
 function onInit() {
-    var menu = createMenuBarButton('Hello', 'hello');
+    const menu = createMenuBarButton('Hello', 'hello');
 }
 ```
 
@@ -11,7 +11,7 @@ However, there are no sub-buttons. They can be added by calling its `addButton(t
 
 ```js
 function onInit() {
-    var menu = createMenuBarButton('Hello', 'hello');
+    const menu = createMenuBarButton('Hello', 'hello');
     menu.addButton('World', () => {
         alert('Hello, world!');
     })
@@ -28,7 +28,7 @@ Final example:
 
 ```js
 function onInit() {
-    var menu = createMenuBarButton('Hello', 'hello');
+    const menu = createMenuBarButton('Hello', 'hello');
     menu.addButton('World', () => alert('Hello, world!'), new KeyCombination('J', ['control', 'shift']));
 }
 ```
