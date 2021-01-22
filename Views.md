@@ -7,11 +7,11 @@ In Chorus, a **view** is an additional window. From JavaScript, a view can be in
 When a `View` is instantiated, the internal components are generated. Then you just need to show it by calling `View#setRoot(root)`, where root is a JavaFX node.
 
 ```js
-var image = new Image('chorus.png'); // Starts from add-on folder
-var view = new View('Example view', image, 500, 300, false);
-var vbox = new VBox();
+const image = new Image('chorus.png'); // Starts from add-on folder
+const view = new View('Example view', image, 500, 300, false);
+const vbox = new VBox();
 vbox.alignment = Alignment.CENTER;
-var imageView = new ImageView(image);
+const imageView = new ImageView(image);
 imageView.preserveRatio = true;
 imageView.fitHeight = view.height;
 vbox.children.add(imageView);
