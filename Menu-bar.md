@@ -12,15 +12,15 @@ However, there are no sub-buttons. They can be added by calling its `addButton(t
 ```js
 function onInit() {
     var menu = createMenuBarButton('Hello', 'hello');
-    menu.addButton('World', function () {
-        print('Hello, world!');
+    menu.addButton('World', () => {
+        alert('Hello, world!');
     })
 }
 ```
 
 ![Menubar](https://i.imgur.com/2BiV4XK.png)
 
-Want to get instance of an existing button? Call `getMenuBarButton(id)` (built-in IDs are `file`, `edit` and `help`).
+If you want to get the instance of an existing button call `getMenuBarButton(id)` (built-in IDs are `file`, `edit`, `addons` and `help`).
 
 We can also set an accelerator (key combination) for the button by instantiating a `KeyCombination` ([see here](https://github.com/iAmGio/chorus/wiki/Key-combinations)).
 
@@ -29,8 +29,6 @@ Final example:
 ```js
 function onInit() {
     var menu = createMenuBarButton('Hello', 'hello');
-    menu.addButton('World', function () {
-        print('Hello, world!')
-    }, new KeyCombination('J', ['control', 'shift']))
+    menu.addButton('World', () => alert('Hello, world!'), new KeyCombination('J', ['control', 'shift']));
 }
 ```
