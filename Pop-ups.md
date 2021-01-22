@@ -5,7 +5,7 @@ A pop-up can be removed by calling `hide()` on its instance.
 ## Text pop-up
 A simple text pop-up can be displayed by calling `showTextPopup(text, x, y)`.   
 ```js
-var popup = showTextPopup('Hello Chorus API', getWindowX() + 200, getWindowY() + 200);
+const popup = showTextPopup('Hello Chorus API', getWindowX() + 200, getWindowY() + 200);
 // ...
 popup.hide();
 ```
