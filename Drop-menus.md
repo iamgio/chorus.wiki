@@ -11,8 +11,8 @@ We can create a new simple button by simply checking the type and calling `menu.
 ```js
 function onDropMenuOpen(type, menu) {
     if(type == 'main') {
-        menu.addButton('Print something', function (area, x, y) {
-            print('Hello, world!');
+        menu.addButton('Print something', (area, x, y) => {
+            alert('Hello, world!');
         })
     }
 }
@@ -30,18 +30,11 @@ It is possible to create menus by calling the `createDropMenu(type, buttons)` fu
 
 ```js
 function onInit() {
-    createDropMenu('my_menu', [
-        {
-            'Button1': function (area, x, y) {
-                print('Button1 pressed');
-            }
-        },
-        {
-            'Button2': function (area, x, y) {
-                print('Button2 pressed');
-            }
+    createDropMenu('my_menu', {
+            'Button1': (area, x, y) => alert('Button1 pressed'),
+            'Button2': (area, x, y) => alert('Button2 pressed')
         }
-    ]);
+    );
 }
 ```
 
