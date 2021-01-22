@@ -10,9 +10,9 @@ Creating custom previews from JavaScript is pretty easy. A preview menu can be s
 
 Example:
 ```js
-var textfield1 = new TextField(); // javafx.scene.control.TextField
-var textfield2 = new TextField();
-var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
+const textfield1 = new TextField(); // javafx.scene.control.TextField
+const textfield2 = new TextField();
+const previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
    // ...
 }, 2 /* in this case, this could be omitted */);
 previewMenu.show();
@@ -36,9 +36,9 @@ We are almost done but, if you type anything, the preview won't update. It's bec
 For more complex bindings, check the `listen(property, action)` top-level function.
 
 ```js
-var textfield1 = new TextField();
-var textfield2 = new TextField();
-var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
+const textfield1 = new TextField();
+const textfield2 = new TextField();
+const previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
     flow.textAlignment = TextAlignment.CENTER;
     flow.layoutY = 50 + index * 30;
 });
@@ -55,9 +55,9 @@ Finally, let the user open the preview from a [drop-menu](https://github.com/iAm
 function onDropMenuOpen(type, menu) {
     if (type == 'previews') {
         menu.addButton('My preview', (area, x, y) {
-            var textfield1 = new TextField();
-            var textfield2 = new TextField();
-            var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
+            const textfield1 = new TextField();
+            const textfield2 = new TextField();
+            const previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
                 flow.textAlignment = TextAlignment.CENTER;
                 flow.layoutY = 50 + index * 30;
             }, 2);
