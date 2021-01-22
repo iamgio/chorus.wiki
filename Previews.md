@@ -12,7 +12,7 @@ Example:
 ```js
 var textfield1 = new TextField(); // javafx.scene.control.TextField
 var textfield2 = new TextField();
-var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], function (flow, index) {
+var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
    // ...
 }, 2 /* in this case, this could be omitted */);
 previewMenu.show();
@@ -21,7 +21,7 @@ previewMenu.show();
 Now we can work on the `initFlow` function. The first parameter, `flow`, is an instance of a JavaFX `TextFlow`, which can be considered as a succession of `Text`s.
 
 ```js
-function (flow, index) {
+(flow, index) => {
     flow.textAlignment = TextAlignment.CENTER; // We center the flow
     flow.layoutY = 50 + index * 30;            // We set the Y coordinate to 50 plus 30 for each index value
 }
@@ -38,7 +38,7 @@ For more complex bindings, check the `listen(property, action)` top-level functi
 ```js
 var textfield1 = new TextField();
 var textfield2 = new TextField();
-var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], function (flow, index) {
+var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
     flow.textAlignment = TextAlignment.CENTER;
     flow.layoutY = 50 + index * 30;
 });
@@ -49,15 +49,15 @@ previewMenu.show();
 
 ![Result 1](https://i.imgur.com/f7KRLDR.png)
 
-Finally, let the user open the preview from a drop-menu button ([see wiki page](https://github.com/iAmGio/chorus/wiki/Drop-menus)):
+Finally, let the user open the preview from a [drop-menu](https://github.com/iAmGio/chorus/wiki/Drop-menus) button:
 
 ```js
 function onDropMenuOpen(type, menu) {
     if (type == 'previews') {
-        menu.addButton('My preview', function (area, x, y) {
+        menu.addButton('My preview', (area, x, y) {
             var textfield1 = new TextField();
             var textfield2 = new TextField();
-            var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], function (flow, index) {
+            var previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
                 flow.textAlignment = TextAlignment.CENTER;
                 flow.layoutY = 50 + index * 30;
             }, 2);
@@ -74,7 +74,7 @@ function onDropMenuOpen(type, menu) {
 You may want to automatically insert selected text into one of the text fields.   
 Just set the value of the text field to `getSelectedText()` inside of a `runLater` block:
 ```js
-runLater(function() {
+runLater(() => {
     textfield1.text = getSelectedText();
 })
 ```
@@ -83,7 +83,7 @@ runLater(function() {
 
 Let's play with text flows:
 ```js
-function (flow, index) {
+(flow, index) => {
     flow.textAlignment = TextAlignment.CENTER;
     flow.layoutY = previewMenu.image.background.height / 2 + 25 * (index - 1)
     flow.styleClass.add('my-text-flow');
