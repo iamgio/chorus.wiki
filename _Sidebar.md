@@ -23,6 +23,7 @@
 * [Ticks](https://github.com/iAmGio/chorus/wiki/Ticks)
 
 # Other
+* [Timing and tasks](https://github.com/iAmGio/chorus/wiki/Timing-and-tasks)
 * [Notifications](https://github.com/iAmGio/chorus/wiki/Notifications)
 * [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
 * [Pop-ups](https://github.com/iAmGio/chorus/wiki/Pop-ups)
