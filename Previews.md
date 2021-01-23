@@ -33,7 +33,7 @@ We are almost done but, if you type anything, the preview won't update. It's bec
 * `bind(property, index)` - Takes a JavaFX property (i.e `textfield.textProperty()`) and flow index
 * `bind(control, index)`  - Takes a JavaFX text control and flow index. Calls the previous method with `control.textProperty()` parameter
 
-For more complex bindings, check the `listen(property, action)` top-level function.
+For more complex bindings, check the `listen(property, action)` top-level function (see [here](https://github.com/iAmGio/chorus/wiki/Timing-and-tasks)).
 
 ```js
 const textfield1 = new TextField();
