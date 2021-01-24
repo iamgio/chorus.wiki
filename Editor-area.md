@@ -15,8 +15,6 @@ area.saveFile();
 area.refresh();
 ```
 
-**IMPORTANT!** Do not call `setStyle` or `setStyleClass` since it would case errors during previews. Use `addStyleClass` instead.
-
 # Custom highlighting
 
 The API allows to highlight several parts of the area **in just one line of code**.   
