@@ -9,6 +9,7 @@ They are: (list will expand)
 * `onDropMenuOpen(type, menu)`: called when a drop-menu is opened. `type` is a string which refers to the unique identifier of the menu. `menu` is the menu itself.
 * `onTabOpen(tab)`: called when a new file is opened in the editor.
 * `onAreaTextChange(change, area)`: called every time a text in an editor area is changed.
+* `onAreaKeyPress(change, area)`: called whe a key or a key combination is pressed inside of a text area. `event` refers to a JavaFX `KeyEvent`.
 * `onHighlightingUpdate(area)`: called whenever an editor area updates its highlighting.
 * `onInfoBoxOpen(box)`: called whenever an information box is opened.
 * `onInfoBoxContentUpdate(box)`: called when an information box text changes (commonly after a connection).
