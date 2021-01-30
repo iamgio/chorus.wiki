@@ -1,14 +1,5 @@
 Let's create our first add-on: head to `{chorus dir}/addons` and create a `.js` file named after your add-on's name (i.e. `myaddon.js`) and open it with any text editor.
 
-The first line must include:
-
-```js
-load(chorus_js_api);
-```
-
-`load` is a useful function included in Nashorn (the built-in engine Java uses to run JavaScript code) which allows to import external JS files.
-`chorus_js_api` is a constant that refers to the API bundled in the application JAR.
-
 Optionally (but highly recommended), define add-on information from code by overriding `credits`, `version`, `description` and `image`:
 
 ```js
