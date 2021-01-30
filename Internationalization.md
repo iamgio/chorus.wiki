@@ -30,13 +30,9 @@ print(translate('messages.hello'));
 
 # Translations from web
 
-Chorus has a built-in library for translating text using [reverso.net](http://reverso.net).   
-You just need to load the `chorus_translate` API right after where you imported the global API:
-```js
-load(chorus_translate);
-```
+Chorus has a built-in [library](https://github.com/iAmGio/chorus/blob/master/src/main/resources/js/translator.js) to translate text via [reverso.net](http://reverso.net).   
 
-After that you can translate text by calling `translateForWeb(from, to, text)`. Example:
+You can translate text by calling `translateFromWeb(from, to, text)`. Example:
 ```js
 translateFromWeb('ita', 'eng', 'Ciao a tutti, grazie per aver usato Chorus!');
 ```
