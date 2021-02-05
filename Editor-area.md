@@ -5,8 +5,8 @@ From the API, the active area is accessible by calling either `getArea()` or `ge
 
 Here are some examples:
 ```js
-area.text;
-area.paragraphs;
+area.getText();
+area.getParagraphs();
 area.getParagraph(index);
 area.insertText(position, text);
 area.replaceText(start, end, text);
@@ -28,7 +28,7 @@ Example:
 
 ```js
 function onTabOpen(tab) {
-    loadStylesheet('style.css', tab.area);
+    loadStylesheet('style.css', tab.getArea());
 }
 
 function onHighlightingUpdate(area) {
