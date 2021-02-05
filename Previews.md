@@ -22,8 +22,8 @@ Now we can work on the `initFlow` function. The first parameter, `flow`, is an i
 
 ```js
 (flow, index) => {
-    flow.textAlignment = TextAlignment.CENTER; // We center the flow
-    flow.layoutY = 50 + index * 30;            // We set the Y coordinate to 50 plus 30 for each index value
+    flow.setTextAlignment(TextAlignment.CENTER); // We center the flow
+    flow.setLayoutY(50 + index * 30);            // We set the Y coordinate to 50 plus 30 for each index value
 }
 ```
 
@@ -39,8 +39,8 @@ For more complex bindings, check the `listen(property, action)` top-level functi
 const textfield1 = new TextField();
 const textfield2 = new TextField();
 const previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
-    flow.textAlignment = TextAlignment.CENTER;
-    flow.layoutY = 50 + index * 30;
+    flow.setTextAlignment(TextAlignment.CENTER);
+    flow.setLayoutY(50 + index * 30);
 });
 previewMenu.bind(textfield1, 0);
 previewMenu.bind(textfield2, 1);
@@ -58,13 +58,13 @@ function onDropMenuOpen(type, menu) {
             const textfield1 = new TextField();
             const textfield2 = new TextField();
             const previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
-                flow.textAlignment = TextAlignment.CENTER;
-                flow.layoutY = 50 + index * 30;
+                flow.setTextAlignment(TextAlignment.CENTER);
+                flow.setLayoutY(50 + index * 30);
             }, 2);
             previewMenu.bind(textfield1, 0);
             previewMenu.bind(textfield2, 1)
-            previewMenu.layoutX = x;
-            previewMenu.layoutY = y;
+            previewMenu.setLayoutX(x);
+            previewMenu.setLayoutY(y);
             previewMenu.show();
         })
     }
@@ -75,7 +75,7 @@ You may want to automatically insert selected text into one of the text fields.
 Just set the value of the text field to `getSelectedText()` inside of a `runLater` block:
 ```js
 runLater(() => {
-    textfield1.text = getSelectedText();
+    textfield1.setText(getSelectedText());
 })
 ```
 
@@ -84,10 +84,10 @@ runLater(() => {
 Let's play with text flows:
 ```js
 (flow, index) => {
-    flow.textAlignment = TextAlignment.CENTER;
-    flow.layoutY = previewMenu.image.background.height / 2 + 25 * (index - 1)
-    flow.styleClass.add('my-text-flow');
-    flow.styleClass.add('my-text-flow-' + index);
+    flow.setTextAlignment(TextAlignment.CENTER);
+    flow.setLayoutY(previewMenu.getImage().getBackground().getHeight() / 2 + 25 * (index - 1))
+    flow.getStyleClass().add('my-text-flow');
+    flow.getStyleClass().add('my-text-flow-' + index);
 }
 ```
 
