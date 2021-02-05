@@ -6,17 +6,17 @@ All of these values can be modified from inside the event.
 
 ```js
 function onInfoBoxOpen(box) {
-    if(box.body.title.startsWith('Chorus')) {
-        box.body.title = 'Chorus';
-        box.body.text = 'Chorus is sick';
-        box.body.url = 'https://chorusmc.org';
-        box.head.imageView.image = new Image('chorus.png');
-        box.head.imageView.fitWidth = 50;
+    if(box.getBody().getTitle().startsWith('Chorus')) {
+        box.getBody().setTitle('Chorus');
+        box.getBody().setText('Chorus is sick');
+        box.getBody().setUrl('https://chorusmc.org');
+        box.getHead().getImageView().setImage(getChorusIcon());
+        box.getHead().getImageView().setFitWidth(50);
     }
 }
 ```
 
-However, after running this sample you'll notice that the text changes because of an ongoing HTTP connection. You can easily prevent the connection to start by setting `box.callUpdate` to false.
+However, after running this sample you'll notice that the text changes because of an ongoing HTTP connection. You can easily prevent the connection to start by calling `box.setCallUpdate(false);`
 
 ![Result](https://i.imgur.com/QkSKMUS.png)
 
