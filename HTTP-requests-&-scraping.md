@@ -32,7 +32,7 @@ try {
 
 A web page can be opened with the user's favorite browser by calling:
 ```js
-chorus.hostServices.showDocument(url);
+chorus.getHostServices().showDocument(url);
 ```
 
 # JSON
