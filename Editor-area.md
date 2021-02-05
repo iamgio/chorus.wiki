@@ -54,8 +54,8 @@ Magic!
 It is possible to create listeners for every time the text is modified inside the `onAreaTextChange(change, area)` event.
 
 `change` has some useful properties:
-* `position` (int) - index where the change happened at
-* `inserted` (string) - added text
-* `insertionEnd` (int) - index where the insertion stopped at
-* `removed` (string) - deleted text
-* `removalEnd` (int) - index where the removal stopped at
+* `getPosition()` (int) - index where the change happened at
+* `getInserted()` (string) - added text
+* `getInsertionEnd()` (int) - index where the insertion stopped at
+* `getRemoved()` (string) - deleted text
+* `getRemovalEnd()` (int) - index where the removal stopped at
