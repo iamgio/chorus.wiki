@@ -10,12 +10,12 @@ When a `View` is instantiated, the internal components are generated. Then you j
 const image = new Image('chorus.png'); // Starts from add-on folder
 const view = new View('Example view', image, 500, 300, false);
 const vbox = new VBox();
-vbox.alignment = Alignment.CENTER;
+vbox.setAlignment(Alignment.CENTER);
 const imageView = new ImageView(image);
-imageView.preserveRatio = true;
-imageView.fitHeight = view.height;
-vbox.children.add(imageView);
-vbox.styleClass.add('pane'); // "pane" is an internally styled class
+imageView.setPreserveRatio(true);
+imageView.setFitHeight(view.getHeight());
+vbox.getChildren().add(imageView);
+vbox.getStyleClass().add('pane'); // "pane" is an internally styled class
 view.setRoot(vbox);
 ```
 
