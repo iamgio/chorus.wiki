@@ -9,29 +9,29 @@ const menu = new Menu('My custom menu', true);
 This will create a new custom menu. Note that it is a JavaFX `VBox`, so we can define some properties:
 
 ```js
-menu.prefWidth = 300;
-menu.spacing = 10; // Space between children
-menu.alignment = Alignment.CENTER;
-menu.style = '-fx-padding: 0 0 10 0'; // Adds 10px to the bottom of the menu
+menu.setPrefWidth(300);
+menu.setSpacing(10); // Space between children
+menu.setAlignment(Alignment.CENTER);
+menu.setStyle('-fx-padding: 0 0 10 0'); // Adds 10px to the bottom of the menu
 ```
 
 Now define children:
 
 ```js
 const textfield = new TextField();
-textfield.promptText = 'Name';
+textfield.setPromptText('Name');
 const button = new Button('Hello!');
-button.setOnAction((e) => {
-    alert('Hello, ' + textfield.text + '!');
+button.setOnAction(e => {
+    alert('Hello, ' + textfield.getText() + '!');
 })
-menu.children.addAll(textfield, button);
+menu.getChildren().addAll(textfield, button);
 ```
 
 Finally define position, and then show it:
 
 ```js
-menu.layoutX = /* x */;
-menu.layoutY = /* y */;
+menu.setLayoutX(/* x */);
+menu.setLayoutY(/* y */);
 menu.show();
 ```
 
