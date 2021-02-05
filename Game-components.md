@@ -6,25 +6,25 @@ All of them can be accessed from JavaScript by calling `getX(name)`, which retur
 
 Since they all differ in some properties, this page will explain their properties explaining what they are and what components inherit them.
 
-## name
+## getName()
 Inherited by all components.  
 Returns the enum name, uppercase and spaces replaced by underscores (e.g. `OAK_PLANKS`).
 
-## formalName
+## getFormalName()
 Inherited by all components.  
 Returns the name capitalized and with spaces (e.g. `Oak planks`).
 
-## icons
+## getIcons()
 Inherited by all component except `Sound`.  
 Returns a list of JavaFX `Image`s.  
 Its size can be either 0 or 1 from 1.13 upwards, but can be any on 1.12 items.
 
-## description
+## getDescription()
 Inherited by `Item`, `Entity`, `Enchantment` and `Effect`.  
 Returns a description synchronously fetched from the official [Minecraft wiki](https://minecraft.gamepedia.com/Minecraft_Wiki).  
 Note that it is not cached.
 
-## id
+## getId()
 Inherited by `Item`, `Enchantment` and `Effect`.  
 Returns a numeric ID.  
 `Item`: always `0` from 1.13 and upwards.  
