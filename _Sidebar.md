@@ -21,6 +21,7 @@
 # Minecraft
 * [Game components](https://github.com/iAmGio/chorus/wiki/Game-components)
 * [Ticks](https://github.com/iAmGio/chorus/wiki/Ticks)
+* [GUI formats](https://github.com/iAmGio/chorus/wiki/GUI-formats)
 
 # Other
 * [Timing and tasks](https://github.com/iAmGio/chorus/wiki/Timing-and-tasks)
@@ -28,6 +29,5 @@
 * [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
 * [Pop-ups](https://github.com/iAmGio/chorus/wiki/Pop-ups)
 * [Views](https://github.com/iAmGio/chorus/wiki/Views)
-* [GUI formats](https://github.com/iAmGio/chorus/wiki/GUI-formats)
 * [Key combinations](https://github.com/iAmGio/chorus/wiki/Key-combinations)
 * [HTTP requests & scraping](https://github.com/iAmGio/chorus/wiki/HTTP-requests-&-scraping)
