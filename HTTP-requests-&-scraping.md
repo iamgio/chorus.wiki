@@ -34,7 +34,7 @@ Note that `connect` runs the task synchronously. Therefore you may want to execu
 
 A web page can be opened with the user's favorite browser by calling:
 ```js
-chorus.getHostServices().showDocument(url);
+openUrl(url);
 ```
 
 # JSON
