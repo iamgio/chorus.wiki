@@ -28,6 +28,8 @@ try {
 }
 ```
 
+Note that `connect` runs the task synchronously. Therefore you may want to execute it asynchronously via `runAsync(action)`.
+
 # Open web pages
 
 A web page can be opened with the user's favorite browser by calling:
