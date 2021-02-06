@@ -18,6 +18,6 @@ Example:
 ```js
 const textfield = new TextField();
 listen(textfield.textProperty(), () => {
-    print(textfield.text);
+    print(textfield.getText());
 });
 ```
