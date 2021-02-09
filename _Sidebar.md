@@ -4,6 +4,7 @@
 * [Configuration](https://github.com/iAmGio/chorus/wiki/Configuration)
 * [Internationalization](https://github.com/iAmGio/chorus/wiki/Internationalization)
 * [Stylesheets](https://github.com/iAmGio/chorus/wiki/Stylesheets)
+* [External libraries](https://github.com/iAmGio/chorus/wiki/External-libraries)
 
 # Editor
 * [Tabs](https://github.com/iAmGio/chorus/wiki/Tabs)
