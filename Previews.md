@@ -54,7 +54,7 @@ Finally, let the user open the preview from a [drop-menu](https://github.com/iAm
 ```js
 function onDropMenuOpen(type, menu) {
     if (type == 'previews') {
-        menu.addButton('My preview', (area, x, y) {
+        menu.addButton('My preview', (area, x, y) => {
             const textfield1 = new TextField();
             const textfield2 = new TextField();
             const previewMenu = new PreviewMenu('My preview', 'image.jpg', [textfield1, textfield2], (flow, index) => {
