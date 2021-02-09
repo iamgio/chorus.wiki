@@ -22,11 +22,11 @@
 * [Game components](https://github.com/iAmGio/chorus/wiki/Game-components)
 * [Ticks](https://github.com/iAmGio/chorus/wiki/Ticks)
 * [GUI formats](https://github.com/iAmGio/chorus/wiki/GUI-formats)
+* [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
 
-# Other
+# Others
 * [Timing and tasks](https://github.com/iAmGio/chorus/wiki/Timing-and-tasks)
 * [Notifications](https://github.com/iAmGio/chorus/wiki/Notifications)
-* [Variables](https://github.com/iAmGio/chorus/wiki/Variables)
 * [Pop-ups](https://github.com/iAmGio/chorus/wiki/Pop-ups)
 * [Views](https://github.com/iAmGio/chorus/wiki/Views)
 * [Key combinations](https://github.com/iAmGio/chorus/wiki/Key-combinations)
