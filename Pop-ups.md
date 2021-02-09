@@ -13,7 +13,7 @@ popup.hide();
 
 ## TextFlow pop-up
 Similar to the previous one, a TextFlow - a JavaFX node - is a label with various parts formatted in different ways. In a nutshell, TextFlows are used wherever a text preview is present.   
-Lucky you, the API provides a function which automatically parses a colored text into a TextFlow: `coloredTextToNode(text, useVariables)` (placeholders will be replaced if `useVariables` is true). Note that this method automatically replaces "_&_" into the chosen color prefix by calling `translateColorPrefixes(text, prefix)`.
+The API provides a function that automatically parses a colored text into a TextFlow: `coloredTextToNode(text, useVariables)` (placeholders will be replaced if `useVariables` is true). Note that this method automatically replaces "_&_" into the chosen color prefix by calling `translateColorPrefixes(text, prefix)`.
 ```js
 showTextFlowPopup(coloredTextToNode('&dHi &5Chorus &d&nAPI'), getWindowX() + 200, getWindowY() + 200);
 ```
