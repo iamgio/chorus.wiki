@@ -7,7 +7,8 @@ They are: (list will expand)
 * `onDisable()`: called once the add-on is manually disabled. NOT called by `onClose()`. [currently unsupported]
 * `onKeyPress(event)`: called every time a key or a key combination is pressed. `event` refers to a JavaFX `KeyEvent`.
 * `onDropMenuOpen(type, menu)`: called when a drop-menu is opened. `type` is a string which refers to the unique identifier of the menu. `menu` is the menu itself.
-* `onTabOpen(tab)`: called when a new file is opened in the editor.
+* `onTabSwitch(tab)`: called when the user changes tab.
+* `onTabOpen(tab)`: called when a new tab is opened.
 * `onAreaTextChange(change, area)`: called every time a text in an editor area is changed.
 * `onAreaKeyPress(change, area)`: called whe a key or a key combination is pressed inside of a text area. `event` refers to a JavaFX `KeyEvent`.
 * `onHighlightingUpdate(area)`: called whenever an editor area updates its highlighting.
