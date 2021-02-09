@@ -12,6 +12,6 @@ image = 'https://i.imgur.com/JQvUs7b.png'; // Will be resized to 64x64
 This information will be shown in the 'My add-ons' view.
 
 
-### Naming conventions
+## Naming conventions
 Add-on names should be lowercase with words separated by dashes.  
 Examples: `my-addon`, `a-very-long-name`.
