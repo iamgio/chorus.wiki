@@ -14,7 +14,7 @@ loadJar('mylib.jar');
 const MyObject = type('my.package.MyObject');
 
 // Instantiating an object
-const myObject = new MyObject(params);
+const myObject = new MyObject(params); // new (type('...'))(params) is valid too
 
 // Calling a static method
 MyObject.staticMethod(); // type('...').staticMethod() is valid too
