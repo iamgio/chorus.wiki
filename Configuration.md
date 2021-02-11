@@ -39,8 +39,11 @@ After that, it is possible to get the config instance by calling `getConfig()`, 
 
 # Interacting from settings
 
-In just one function, Chorus will be able to add your configuration to the settings window.   
-It's needed to call `allowSettings(true)` right after `createConfig`. This will take every key (except those starting with an underscore) and will automatically generate its own setting section.  
+In just one function, Chorus is able to make your configuration editable within the settings window.   
+It's needed to call `allowSettings(true)` right after `createConfig`.   
+
+By default this will take every key (except those starting with an underscore) and will automatically generate its own setting section.  
+However, you should use [translations](https://github.com/iAmGio/chorus/wiki/Internationalization) for a better text handling (see below the example).  
 Note that nested YAML keys are not supported.
 
 Example:   
@@ -56,3 +59,39 @@ _this_is_not_included: abc
 ```
 
 ![Result](https://i.imgur.com/toPS6e3.png)
+
+## Settings translation schemes
+The best way to approach generated settings is [internationalization](https://github.com/iAmGio/chorus/wiki/Internationalization).  
+In order to enable it just call `translateConfigSettings(true)` right after `allowSettings(true)`. This will load texts from `translationMap` instead of having a fixed value.
+
+Let's say your add-on has a config key named `my_key`, then your `translationMap` will contain something like this:
+
+```js
+translationMap = {
+    // ...
+    'config.my_key': {
+        en: 'My key',
+        it: 'La mia chiave',
+        de: 'Meine Taste',
+    }
+}
+```
+As you can see you can have a much more flexible control over key names by just adding your key preceded by `config.`.
+
+Additionally, translated settings also have descriptions support, that can't be handled within the "traditional" way.  
+In order to define a description just create a new translation value bound to the same as before with the `.text` suffix, like the following:
+```js
+translationMap = {
+    // ...
+    'config.my_key': {
+        en: 'My key',
+        it: 'La mia chiave',
+        de: 'Meine Taste',
+    },
+    'config.my_key.text': {
+        en: 'This is your personal key.',
+        it: 'Questa è la mia chiave personale.',
+        de: 'Dies ist mein persönlicher Schlüssel.',
+    }
+}
+```
