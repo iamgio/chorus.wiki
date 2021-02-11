@@ -1,15 +1,16 @@
 Chorus' API makes it easy to create Spigot-like configurations. Just call the `createConfig` and pass the content as a JavaScript map:
 
 ```js
-function onLoad() {
-    createConfig({
-        'key1': 'value',
-        'key2': {
-            'int': 1,
-            'string': 'abc'
-        }
-    })
-}
+createConfig({
+    'key1': 'value',
+    'key2': {
+        'int': 1,
+        'string': 'abc'
+    },
+    'key3': list( // Use the list(...) function here, using the default js [...] operator causes errors.
+        'This', 'is', 'a', 'list'
+    )
+});
 ```
 
 Will generate the following:
