@@ -77,7 +77,8 @@ translationMap = {
     }
 }
 ```
-As you can see you can have a much more flexible control over key names by just adding your key preceded by `config.`.
+As you can see you can have a much more flexible control over key names by just adding your key preceded by `config.`.  
+Remember that you don't strictly have to translate your strings to every language Chorus supports. You can even just set translations for English only that will be picked by default.
 
 Additionally, translated settings also have descriptions support, that can't be handled with the "traditional" way.  
 In order to define a description just create a new translation value bound to the same as before with the `.text` suffix, like the following:
