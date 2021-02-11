@@ -59,7 +59,7 @@ list_example:
 _this_is_not_included: abc
 ```
 
-![Result](https://i.imgur.com/toPS6e3.png)
+![Result](https://i.imgur.com/Kbelcgh.jpg)
 
 ## Settings translation schemes
 The best way to approach generated settings is [internationalization](https://github.com/iAmGio/chorus/wiki/Internationalization).  
@@ -97,3 +97,5 @@ translationMap = {
     }
 }
 ```
+
+![Result](https://i.imgur.com/WjTvMZI.jpg)
