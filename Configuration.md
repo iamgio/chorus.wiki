@@ -78,7 +78,7 @@ translationMap = {
 ```
 As you can see you can have a much more flexible control over key names by just adding your key preceded by `config.`.
 
-Additionally, translated settings also have descriptions support, that can't be handled within the "traditional" way.  
+Additionally, translated settings also have descriptions support, that can't be handled with the "traditional" way.  
 In order to define a description just create a new translation value bound to the same as before with the `.text` suffix, like the following:
 ```js
 translationMap = {
