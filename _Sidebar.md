@@ -1,8 +1,8 @@
 # Getting started
 * [Your first add-on](https://github.com/iAmGio/chorus/wiki/Your-first-add-on)
 * [Events](https://github.com/iAmGio/chorus/wiki/Events)
-* [Configuration](https://github.com/iAmGio/chorus/wiki/Configuration)
 * [Internationalization](https://github.com/iAmGio/chorus/wiki/Internationalization)
+* [Configuration](https://github.com/iAmGio/chorus/wiki/Configuration)
 * [Stylesheets](https://github.com/iAmGio/chorus/wiki/Stylesheets)
 * [External libraries](https://github.com/iAmGio/chorus/wiki/External-libraries)
 
