@@ -7,7 +7,7 @@ createConfig({
         'int': 1,
         'string': 'abc'
     },
-    'key3': list( // Use the list(...) function here, using the default js [...] operator causes errors.
+    'key3': list( // Using the list(...) function as the default js [...] operator causes errors.
         'This', 'is', 'a', 'list'
     )
 });
