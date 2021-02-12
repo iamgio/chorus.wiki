@@ -20,6 +20,12 @@ const myObject = new MyObject(params); // new (type('...'))(params) is valid too
 MyObject.staticMethod(); // type('...').staticMethod() is valid too
 ```
 
+In case any error regarding missing internal resources occurs while using `loadJar` consider switching to a class loader approach using `createClassLoader(jar);`:  
+```js
+const loader = createClassLoader('mylib.jar');
+const MyObject = type('my.package.MyObject', loader);
+```
+
 ## JS dependencies
 A JavaScript file can be imported either locally or remotely.  
 A local file can be imported via the `loadJS(js)` function. As for loading JARs, `js` is a relative path that starts from your add-on's folder.  
