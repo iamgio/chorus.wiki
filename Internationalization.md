@@ -30,7 +30,7 @@ print(translate('messages.hello'));
 
 # Translations from web
 
-Chorus has a built-in [library](https://github.com/iAmGio/chorus/blob/master/src/main/resources/js/translator.js) to translate text via [reverso.net](http://reverso.net).   
+Chorus has a built-in function to translate text via [reverso.net](http://reverso.net).   
 
 You can translate text by calling `translateFromWeb(from, to, text)`. Example:
 ```js
