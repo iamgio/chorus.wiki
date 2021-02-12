@@ -32,7 +32,7 @@ print(translate('messages.hello'));
 
 Chorus has a built-in function to translate text via [reverso.net](http://reverso.net).   
 
-You can translate text by calling `translateFromWeb(from, to, text)`. Example:
+You can dynamically translate a string by calling `translateFromWeb(from, to, text)`. Example:
 ```js
 translateFromWeb('ita', 'eng', 'Ciao a tutti, grazie per aver usato Chorus!');
 ```
