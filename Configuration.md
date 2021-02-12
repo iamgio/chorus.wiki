@@ -59,6 +59,14 @@ list_example:
 _this_is_not_included: abc
 ```
 
+You can also add listeners that will be called whenever the user changes a field from settings by calling `addConfigListener(key, action`):
+```js
+addConfigListener('string_example', () => {
+    const value = getConfig().get('string_example');
+    print(value);
+});
+```
+
 ![Result](https://i.imgur.com/Kbelcgh.jpg)
 
 ## Settings translation schemes
