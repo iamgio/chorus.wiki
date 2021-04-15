@@ -10,7 +10,9 @@ function onLoad() {
         'messages.hello': {
             en: 'Hello in English',
             it: 'Ciao in italiano',
-            de: 'Hallo auf Deutsch'
+            de: 'Hallo auf Deutsch',
+            ru: 'Здравствуйте по-русски',
+            zhcn: '中文你好'
         },
         'other': {
             ...
@@ -19,7 +21,7 @@ function onLoad() {
 }
 ```
 
-As you can see, the values of `translationMap` are other maps built by language tag on the left and translation on the right. Current supported languages are English (`en`), Italian (`it`) and German (`de`).
+As you can see, the values of `translationMap` are other maps built by language tag on the left and translation on the right. Current supported languages are English (`en`), Italian (`it`), German (`de`), Russian (`ru`) and simplified Chinese (`zhcn`).
 
 **NOTE!** If a sub-map misses of a language tag, it will take the English value.
 
