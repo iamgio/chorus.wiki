@@ -3,7 +3,7 @@ There are many features in Chorus which use insert menus. The API allows to crea
 In this example, we are going to create an insert menu containing items, opened when a dot is typed in the area, and will insert the name of the selected item to the area content:   
 ```js
 function onAreaTextChange(change, area) {
-    if(change.inserted == '.') {
+    if(change.getInserted() == '.') {
         const menu = new InsertMenu(getItems());
         menu.setOnSelect(() => {
             area.insertText(area.getCaretPosition(), menu.getSelected());
